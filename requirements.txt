@@ -1,0 +1,9 @@
+streamlit
+numpy
+pandas
+plotly
+scipy
+pydeck
+xarray
+netCDF4
+h5netcdf
